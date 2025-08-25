@@ -1,0 +1,95 @@
+/* Resetando estilos padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo global */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4CAF50; /* Verde representando o campo */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* Seção Principal */
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.intro, .benefits {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.intro h2, .benefits h2 {
+    color: #4CAF50;
+    font-size: 2rem;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.benefits ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+.benefits li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.benefits li strong {
+    color: #4CAF50;
+}
+
+/* Seção de Imagem */
+.image {
+    text-align: center;
+}
+
+.image img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 1rem;
+}
